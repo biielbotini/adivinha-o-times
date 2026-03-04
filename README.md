@@ -1,1 +1,0 @@
-# adivinha-o-times
